@@ -1,0 +1,7 @@
+results/v1/
+results/test2/
+data
+*.log
+__pycache__/
+tts
+work/
