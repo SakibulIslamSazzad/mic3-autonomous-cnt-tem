@@ -1,0 +1,5 @@
+numpy
+scipy
+scikit-image
+matplotlib
+# temtwin: pip install ./tem_sim/py (GPL-3.0-or-later, needs Rust)
